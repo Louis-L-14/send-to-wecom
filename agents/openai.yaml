@@ -1,0 +1,6 @@
+interface:
+  display_name: "Send to WeCom"
+  short_description: "Publish local files as WeCom docs"
+  default_prompt: "Use $send-to-wecom to publish these local files or folders to WeCom docs."
+policy:
+  allow_implicit_invocation: true

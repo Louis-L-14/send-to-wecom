@@ -1,0 +1,16 @@
+{
+  "name": "send-to-wecom-scripts",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "BOT-only local file to WeCom document publisher for the send-to-wecom Codex skill.",
+  "scripts": {
+    "doctor": "node send_to_wecom.mjs doctor",
+    "capabilities": "node send_to_wecom.mjs capabilities",
+    "auth:init": "node send_to_wecom.mjs auth init",
+    "sync:dry-run": "node send_to_wecom.mjs sync --inputs"
+  },
+  "dependencies": {
+    "@wecom/cli": "0.1.9"
+  }
+}

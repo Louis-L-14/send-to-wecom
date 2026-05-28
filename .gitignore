@@ -1,0 +1,33 @@
+# Dependencies and caches
+node_modules/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+
+# OS/editor noise
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Environment and secrets
+.env
+.env.*
+*.pem
+*.key
+*.secret
+*secret*
+*token*
+*credential*
+
+# send-to-wecom local state
+manifest.json
+.send-to-wecom/
+send-to-wecom/
+
+# WeCom local credentials must stay in each user's home config.
+.config/wecom/
+**/.config/wecom/
